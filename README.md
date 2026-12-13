@@ -1,31 +1,40 @@
- ## Olá! Eu sou Ricardo Santos
-<hr>
+## Olá! Eu sou Ricardo Santos
+**Desenvolvedor Back-end Java** | **Spring Boot** | **APIs REST** | **Bancos de Dados Relacionais**
 
-## Contato
+Focado na construção e evolução de APIs REST, serviços corporativos e regras de negócio com Java e Spring Boot, com atuação em arquiteturas multi-tenant, modelagem e otimização de consultas em bancos relacionais, testes automatizados e conteinerização com Docker[cite: 5].
 
-[![LinkEdin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ricardo-ribeiro-santos)
-[![GMail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaonks@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ricardo-ribeiro-santos)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaonks@gmail.com)
 
-## Estatísticas
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=chaonks&show_icons=true&theme=transparent&bg_color=1C1C1C&border_color=30A3DC&title_color=&text_color=FFF&hide_title=true)
+---
 
 ## Habilidades
 
-<div style="display: inline_block"></br>
-  <img height="50" width="" align="center"alt="java"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg"/>
-  <img height="70" width="" align="center"alt="mysql"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" />&nbsp;&nbsp;&nbsp;
-  <img height="30" width="" align="center"alt="spring"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" /> &nbsp;&nbsp;
-  <img height="65" width="" align="center"alt="junit"src="https://avatars.githubusercontent.com/u/874086?s=200&v=4" />&nbsp;&nbsp;
-  <img height="70" width="" align="center"alt="git"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain-wordmark.svg" />&nbsp;&nbsp;
-  <img height="35" width="" align="center"alt="github"src="https://cdn-icons-png.flaticon.com/512/270/270798.png" />&nbsp;&nbsp;
-  <img height="35" width="" align="center"alt="postman"src="https://www.svgrepo.com/show/354202/postman-icon.svg" />
-              
-</div></br>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" alt="Gradle" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" alt="Maven" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" height="40" />&nbsp;&nbsp;
+  <img src="https://www.svgrepo.com/show/354202/postman-icon.svg" alt="Postman" height="40" />
+</p>
 
- Surpreender o mundo através de aplicações e tecnologias. 
+* **Linguagens & Frameworks:** Java (11, 17 e 25), Spring Boot
+* **Bancos de Dados Relacionais:** MariaDB, PostgreSQL, Liquibase
+* **APIs & Documentação:** APIs REST, Swagger
+* **Qualidade & Testes:** JUnit 5, Mockito
+* **Ferramentas:** Gradle, Maven, Docker, GitHub[cite: 5]
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaonks&layout=donut-vertical&bg_color=1C1C1C&border_color=30A3DC&title_color=&text_color=FFF)](https://github.com/Chaonks/github-readme-stats)
+---
+
+## Estatísticas
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Chaonks&show_icons=true&theme=transparent&bg_color=1C1C1C&border_color=30A3DC&text_color=FFF&hide_title=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaonks&layout=donut-vertical&bg_color=1C1C1C&border_color=30A3DC&title_color=&text_color=FFF)
+
+---
 
 ### Contribuições
 
@@ -35,3 +44,6 @@
 
 [![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Chaonks&repo=java-restful-api&bg_color=1C1C1C&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=&text_color=FFF)](https://github.com/Chaonks/java-restful-api)
 
+---
+
+*Surpreender o mundo através de aplicações e tecnologias.*
