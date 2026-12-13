@@ -12,10 +12,10 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
 
 | Área | Tecnologias | Ícones |
 | :--- | :--- | :--- |
-| **Back-end & Frameworks** | Java (11, 17 e 25), Spring Boot | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" height="28" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" height="28" /> |
+| **Back-end & Frameworks** | Java (11, 17 e 25), Spring Boot | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" height="28" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" height="28" /> |
 | **Bancos & Migrações** | PostgreSQL, MariaDB, Liquibase | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="28" /> |
-| **Build, Testes & APIs** | Gradle, Maven, JUnit 5, Mockito, APIs REST, Swagger | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" alt="Gradle" height="28" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" alt="Maven" height="28" /> <img src="https://raw.githubusercontent.com/junit-team/junit5/86465f4f491219ad0c0cf9c64eddca7b0edeb86f/assets/img/junit5-logo.svg" alt="JUnit 5" height="28" /> |
-| **Containers & Versionamento** | Docker, Git, GitHub | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" height="28" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="28" /> |
+| **Build, Testes & APIs** | Gradle, Maven, JUnit 5, Mockito, APIs REST, Swagger | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" alt="Gradle" height="28" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" alt="Maven" height="28" />&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/junit-team/junit5/86465f4f491219ad0c0cf9c64eddca7b0edeb86f/assets/img/junit5-logo.svg" alt="JUnit 5" height="28" /> |
+| **Containers & Versionamento** | Docker, Git, GitHub | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" height="28" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="28" /> |
 
 ---
 
@@ -23,7 +23,7 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Chaonks&locale=pt-BR&show_icons=true&theme=transparent&bg_color=1C1C1C&border_color=30A3DC&text_color=FFF&hide_title=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaonks&locale=pt-BR&layout=donut-vertical&bg_color=1C1C1C&border_color=30A3DC&title_color=&text_color=FFF)
-![GitHub Streak](https://streak-stats.demolab.com/?user=Chaonks&locale=pt_BR&background=1C1C1C&border=30A3DC&stroke=30A3DC&ring=30A3DC&fire=30A3DC&currStreakLabel=30A3DC&sideNums=FFF&currStreakNum=FFF&sideLabels=FFF&dates=CCC)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Chaonks&locale=pt-BR&background=1C1C1C&border=30A3DC&stroke=30A3DC&ring=30A3DC&fire=30A3DC&currStreakLabel=30A3DC&sideNums=FFF&currStreakNum=FFF&sideLabels=FFF&dates=CCC)
 
 ---
 
