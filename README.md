@@ -47,17 +47,4 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
 
 ---
 
-## Estatísticas
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Chaonks&show_icons=true&theme=transparent&bg_color=1C1C1C&border_color=30A3DC&text_color=FFF&hide_title=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaonks&layout=donut-vertical&bg_color=1C1C1C&border_color=30A3DC&title_color=&text_color=FFF)
-
----
-
-### Projetos
-
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Chaonks&repo=java-restful-api&bg_color=1C1C1C&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=&text_color=FFF)](https://github.com/Chaonks/java-restful-api)
-
----
-
 *Surpreender o mundo através de aplicações e tecnologias.*
