@@ -21,14 +21,11 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
 
 ## Estatísticas
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chaonks&locale=pt-BR&show_icons=true&theme=transparent&bg_color=1C1C1C&border_color=30A3DC&text_color=FFF&hide_title=true" alt="Estatísticas GitHub" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaonks&locale=pt-BR&layout=donut-vertical&bg_color=1C1C1C&border_color=30A3DC&title_color=&text_color=FFF" alt="Linguagens Mais Usadas" />
-</p>
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Chaonks&locale=pt-BR&show_icons=true&theme=transparent&bg_color=1C1C1C&border_color=30A3DC&text_color=FFF&hide_title=true)
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=Chaonks&locale=pt_BR&background=1C1C1C&border=30A3DC&stroke=30A3DC&ring=30A3DC&fire=30A3DC&currStreakLabel=30A3DC&sideNums=FFF&currStreakNum=FFF&sideLabels=FFF&dates=CCC" alt="Sequência de Contribuições" />
-</p>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaonks&locale=pt-BR&layout=donut&bg_color=1C1C1C&border_color=30A3DC&title_color=&text_color=FFF)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=Chaonks&locale=pt-BR&background=1C1C1C&border=30A3DC&stroke=30A3DC&ring=30A3DC&fire=30A3DC&currStreakLabel=30A3DC&sideNums=FFF&currStreakNum=FFF&sideLabels=FFF&dates=CCC)
 
 ---
 
