@@ -18,15 +18,15 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" alt="Maven" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="40" />&nbsp;&nbsp;
-  <img src="https://www.svgrepo.com/show/354202/postman-icon.svg" alt="Postman" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" height="40" />&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/junit-team/junit5/86465f4f491219ad0c0cf9c64eddca7b0edeb86f/assets/img/junit5-logo.svg" alt="JUnit 5" height="40" />
 </p>
 
-* **Linguagens & Frameworks:** Java (11, 17 e 25), Spring Boot
-* **Bancos de Dados Relacionais:** MariaDB, PostgreSQL, Liquibase
-* **APIs & Documentação:** APIs REST, Swagger
-* **Qualidade & Testes:** JUnit 5, Mockito
-* **Ferramentas:** Gradle, Maven, Docker, GitHub
+- **Linguagens & Frameworks:** Java (11, 17 e 25), Spring Boot
+- **Bancos de Dados Relacionais:** MariaDB, PostgreSQL, Liquibase
+- **APIs & Documentação:** APIs REST, Swagger
+- **Qualidade & Testes:** JUnit 5, Mockito
+- **Ferramentas:** Gradle, Maven, Docker, GitHub
 
 ---
 
