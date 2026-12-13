@@ -47,16 +47,6 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
 
 ---
 
-*Surpreender o mundo através de aplicações e tecnologias.*## Olá! Eu sou Ricardo Santos
-**Desenvolvedor Back-end Java** | **Spring Boot** | **APIs REST** | **Bancos de Dados Relacionais**
-
-Focado na construção e evolução de APIs REST, serviços corporativos e regras de negócio com Java e Spring Boot, com atuação em arquiteturas multi-tenant, modelagem e otimização de consultas em bancos relacionais, testes automatizados e conteinerização com Docker.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ricardo-ribeiro-santos)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaonks@gmail.com)
-
----
-
 ## Estatísticas
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Chaonks&show_icons=true&theme=transparent&bg_color=1C1C1C&border_color=30A3DC&text_color=FFF&hide_title=true)
