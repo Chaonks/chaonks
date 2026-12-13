@@ -14,11 +14,12 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="40" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" alt="Gradle" height="40" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Gradle-38BDF8?style=for-the-badge&logo=gradle&logoColor=0F172A" alt="Gradle" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" alt="Maven" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="40" />&nbsp;&nbsp;
-  <img src="https://www.svgrepo.com/show/354202/postman-icon.svg" alt="Postman" height="40" />
+  <img src="https://www.svgrepo.com/show/354202/postman-icon.svg" alt="Postman" height="40" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/F0F6FC?style=for-the-badge&logo=junit5&logoColor=25A162" alt="JUnit" height="40" />
 </p>
 
 * **Linguagens & Frameworks:** Java (11, 17 e 25), Spring Boot
