@@ -19,7 +19,7 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="40" />&nbsp;&nbsp;
   <img src="https://www.svgrepo.com/show/354202/postman-icon.svg" alt="Postman" height="40" />&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" height="28" />
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/junit5.svg" alt="JUnit 5" height="40" />
 </p>
 
 * **Linguagens & Frameworks:** Java (11, 17 e 25), Spring Boot
