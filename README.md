@@ -1,7 +1,7 @@
 ## Olá! Eu sou Ricardo Santos
 **Desenvolvedor Back-end Java** | **Spring Boot** | **APIs REST** | **Bancos de Dados Relacionais**
 
-Focado na construção e evolução de APIs REST, serviços corporativos e regras de negócio com Java e Spring Boot, com atuação em arquiteturas multi-tenant, modelagem e otimização de consultas em bancos relacionais, testes automatizados e conteinerização com Docker[cite: 3].
+Focado na construção e evolução de APIs REST, serviços corporativos e regras de negócio com Java e Spring Boot, com atuação em arquiteturas multi-tenant, modelagem e otimização de consultas em bancos relacionais, testes automatizados e conteinerização com Docker.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ricardo-ribeiro-santos)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaonks@gmail.com)
@@ -18,15 +18,14 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" alt="Maven" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="40" />&nbsp;&nbsp;
-  <img src="https://www.svgrepo.com/show/354202/postman-icon.svg" alt="Postman" height="40" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/junit5.svg" alt="JUnit 5" height="40" />
+  <img src="https://www.svgrepo.com/show/354202/postman-icon.svg" alt="Postman" height="40" />
 </p>
 
 * **Linguagens & Frameworks:** Java (11, 17 e 25), Spring Boot
 * **Bancos de Dados Relacionais:** MariaDB, PostgreSQL, Liquibase
 * **APIs & Documentação:** APIs REST, Swagger
 * **Qualidade & Testes:** JUnit 5, Mockito
-* **Ferramentas:** Gradle, Maven, Docker, GitHub[cite: 3]
+* **Ferramentas:** Gradle, Maven, Docker, GitHub
 
 ---
 
