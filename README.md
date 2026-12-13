@@ -22,8 +22,8 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
 ## Estatísticas
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chaonks&locale=pt-BR&show_icons=true&theme=transparent&bg_color=1C1C1C&border_color=30A3DC&text_color=FFF&hide_title=true" alt="Estatísticas GitHub" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaonks&locale=pt-BR&layout=compact&bg_color=1C1C1C&border_color=30A3DC&title_color=&text_color=FFF" alt="Linguagens Mais Usadas" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Chaonks&locale=pt-BR&show_icons=true&theme=transparent&bg_color=1C1C1C&border_color=30A3DC&text_color=FFF&hide_title=true" alt="Estatísticas GitHub" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaonks&locale=pt-BR&layout=donut-vertical&bg_color=1C1C1C&border_color=30A3DC&title_color=&text_color=FFF" alt="Linguagens Mais Usadas" />
 </p>
 
 <p align="left">
