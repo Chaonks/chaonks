@@ -37,10 +37,6 @@ Focado na construção e evolução de APIs REST, serviços corporativos e regra
 
 ---
 
-### Contribuições
-
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Chaonks&repo=dio-lab-open-source&bg_color=1C1C1C&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=&text_color=FFF)](https://github.com/Chaonks/dio-lab-open-source)
-
 ### Projetos
 
 [![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Chaonks&repo=java-restful-api&bg_color=1C1C1C&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=&text_color=FFF)](https://github.com/Chaonks/java-restful-api)
